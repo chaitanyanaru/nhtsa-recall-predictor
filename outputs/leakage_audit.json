@@ -1,0 +1,21 @@
+{
+  "audit": {
+    "n_groups": 8421,
+    "n_positive_groups": 2659,
+    "positive_groups_with_recall_date": 2650,
+    "share_pos_recall_before_first_complaint": 0.45811320754716983,
+    "share_pos_recall_before_median_complaint": 0.8943396226415095,
+    "share_pos_complaints_filed_after_recall": 0.8377763544404444,
+    "share_complaints_mentioning_recall_pos": 0.3351466414380322,
+    "share_complaints_mentioning_recall_neg": 0.16729091087361506
+  },
+  "pre_recall_split": {
+    "complaints_kept": 117271,
+    "complaints_removed": 77735,
+    "n_groups": 6546,
+    "pos_rate": 0.11976779997348785,
+    "n_test": 1308,
+    "recall_in_vocab": true,
+    "nhtsa_in_vocab": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "n_groups": 8421,
+  "pos_rate": 0.31575822830200195,
+  "n_recall_keys": 77845,
+  "n_train": 5897,
+  "n_val": 841,
+  "n_test": 1683,
+  "pos_train": 0.3159233629703522,
+  "pos_val": 0.3151010572910309,
+  "pos_test": 0.31550800800323486,
+  "n_features": 208,
+  "lr_iters": 134,
+  "lr_final_loss": 0.45825339330499665,
+  "cm_Majority Baseline": {
+    "TN": 1152,
+    "FP": 0,
+    "FN": 531,
+    "TP": 0
+  },
+  "cm_Logistic Regression": {
+    "TN": 1064,
+    "FP": 88,
+    "FN": 255,
+    "TP": 276
+  },
+  "cm_Decision Tree": {
+    "TN": 1041,
+    "FP": 111,
+    "FN": 297,
+    "TP": 234
+  },
+  "cm_Random Forest": {
+    "TN": 1111,
+    "FP": 41,
+    "FN": 307,
+    "TP": 224
+  }
+}
